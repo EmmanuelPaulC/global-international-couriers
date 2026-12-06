@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Track a parcel | Global International Couriers</title><meta name="description" content="Track a DHL, FedEx, UPS, Aramex, Bluedart or DPD shipment."><meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Noto+Sans+Devanagari:wght@600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0A1F44',brand:'#1D5FD1',sky:'#DCE8FF',amber:'#FFB400',paper:'#FFF4D1',stamp:'#D93A2B'}}}}</script>
+<script>(function(){var d=document.documentElement;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("js-motion");if(/(^|\/)(index\.html)?$/.test(location.pathname)&&!sessionStorage.getItem("gic-seen"))d.classList.add("has-intro")}catch(e){}})()</script>
+<link rel="stylesheet" href="assets/css/styles.css"></head>
+<body class="pb-16 md:pb-0">
+<header class="sticky z-30 bg-white border-b-[3px] border-ink" data-nav><div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+<a href="index.html" class="logo" aria-label="Global International Couriers, home"><svg class="logo-mark" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="6" width="46" height="46" rx="9" fill="#0A1F44"/><rect x="2" y="2" width="46" height="46" rx="9" fill="#FFB400" stroke="#0A1F44" stroke-width="3"/><circle cx="25" cy="25" r="14" fill="#1D5FD1" stroke="#0A1F44" stroke-width="3"/><ellipse cx="25" cy="25" rx="5.5" ry="14" fill="none" stroke="#fff" stroke-width="2"/><path d="M11 25h28" stroke="#fff" stroke-width="2"/><ellipse cx="25" cy="25" rx="21" ry="7.5" transform="rotate(-28 25 25)" fill="none" stroke="#0A1F44" stroke-width="4"/><circle cx="42" cy="12" r="5" fill="#D93A2B" stroke="#0A1F44" stroke-width="2.5"/></svg><span class="logo-text"><span class="logo-top">GLOBAL</span><span class="logo-bot">International Couriers</span></span></a>
+<nav aria-label="Main" class="hidden md:flex gap-7 font-bold items-center"><a href="index.html" class="hover:text-brand">Home</a><a href="track.html" class="text-brand">Track</a><a href="pickup.html" class="hover:text-brand">Pickup</a><a href="contact.html" class="hover:text-brand">Contact</a><a href="contact.html#quote" class="btn btn-primary !py-2">Get a quote</a></nav>
+<button id="nav-toggle" class="md:hidden btn btn-light !py-2" aria-expanded="false" aria-controls="nav-menu">Menu</button></div>
+<nav id="nav-menu" aria-label="Mobile" class="hidden md:hidden px-4 pb-3 border-t-2 border-ink font-bold"><a class="block py-2 " href="index.html">Home</a><a class="block py-2 text-brand" href="track.html">Track</a><a class="block py-2 " href="pickup.html">Pickup</a><a class="block py-2 " href="contact.html">Contact</a></nav></header>
+<main>
+<section id="track" class="bg-brand text-white border-y-[3px] border-ink">
+<div class="max-w-6xl mx-auto px-4 py-14 grid gap-8 md:grid-cols-2 items-center">
+<div><p class="hi text-amber">Track · <span lang="hi">ट्रैक</span></p>
+<h1 class="mt-1 text-3xl md:text-5xl font-extrabold">Where is my <em class="acc">parcel?</em></h1>
+<p class="mt-4 text-lg text-sky">Choose the carrier and enter the tracking number. We open the carrier’s official tracking page.</p></div>
+<div class="waybill"><div class="waybill-body">
+<form id="track-form" novalidate class="grid gap-3">
+<div><label class="font-bold text-sm" for="carrier">Carrier</label><select class="field" id="carrier" name="carrier"><option value="">Choose carrier</option><option>DHL</option><option>FedEx</option><option>UPS</option><option>Aramex</option><option>Bluedart</option><option>DPD</option></select></div>
+<div><label class="font-bold text-sm" for="number">Tracking number</label><input class="field" id="number" name="number" autocomplete="off"></div>
+<p id="track-error" class="err" role="alert"></p>
+<button class="btn btn-primary" type="submit">Track on carrier site</button></form></div></div>
+</div></section>
+</main>
+<div class="tape mt-16"></div>
+<footer class="bg-ink text-white"><div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+<div><span class="logo on-dark"><svg class="logo-mark" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="6" width="46" height="46" rx="9" fill="#0A1F44"/><rect x="2" y="2" width="46" height="46" rx="9" fill="#FFB400" stroke="#0A1F44" stroke-width="3"/><circle cx="25" cy="25" r="14" fill="#1D5FD1" stroke="#0A1F44" stroke-width="3"/><ellipse cx="25" cy="25" rx="5.5" ry="14" fill="none" stroke="#fff" stroke-width="2"/><path d="M11 25h28" stroke="#fff" stroke-width="2"/><ellipse cx="25" cy="25" rx="21" ry="7.5" transform="rotate(-28 25 25)" fill="none" stroke="#0A1F44" stroke-width="4"/><circle cx="42" cy="12" r="5" fill="#D93A2B" stroke="#0A1F44" stroke-width="2.5"/></svg><span class="logo-text"><span class="logo-top">GLOBAL</span><span class="logo-bot">International Couriers</span></span></span><p class="mt-2 text-sky">Serving Hyderabad for more than a decade. Lakdikapul. DHL, FedEx, UPS, Aramex, Bluedart and DPD.</p></div>
+<div><p class="font-bold mb-2">Contact</p><p data-gic-text="address"></p><p class="mt-1" data-gic-text="hours"></p><p class="mt-1"><a data-call class="underline" href="#" data-gic-text="phoneDisplay"></a></p></div>
+<div><p class="font-bold mb-2">Pages</p><ul class="space-y-1 underline"><li><a href="index.html">Home</a></li><li><a href="track.html">Track</a></li><li><a href="pickup.html">Pickup</a></li><li><a href="contact.html">Contact</a></li></ul></div></div>
+<p class="text-center text-sm text-sky/70 pb-6 px-4">Business website built as a Web Development final project, used with the owner’s permission.</p></footer>
+<div class="md:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-3 border-t-[3px] border-ink bg-white font-extrabold text-center" style="padding-bottom:env(safe-area-inset-bottom,0px)">
+<a data-call href="#" class="py-4">Call</a><a data-wa href="#" class="py-4 bg-[#128C4A] text-white">WhatsApp</a><a href="contact.html#quote" class="py-4 bg-amber">Quote</a></div>
+<script src="assets/js/config.js"></script><script src="assets/js/app.js"></script><script src="assets/vendor/gsap.min.js" defer></script><script src="assets/vendor/ScrollTrigger.min.js" defer></script><script src="assets/js/motion.js" defer></script>
+</body></html>
